@@ -1,0 +1,25 @@
+"""
+配置文件示例
+复制此文件为 config.py 并修改相应配置
+"""
+import os
+
+# Flask配置
+SECRET_KEY = os.environ.get('SECRET_KEY', 'your-secret-key-here-change-this-in-production')
+
+# 数据库配置
+DATABASE = 'email_verification.db'
+
+# 邮箱转发配置（如果使用转发方式）
+FORWARD_DOMAIN = 'yourdomain.com'  # 您的域名
+
+# Microsoft OAuth配置（如果使用OAuth方式）
+MICROSOFT_CLIENT_ID = 'your-client-id'
+MICROSOFT_CLIENT_SECRET = 'your-client-secret'
+MICROSOFT_REDIRECT_URI = 'https://yourdomain.com/oauth/callback'
+
+# 应用配置
+DEBUG = False  # 生产环境请设置为False
+HOST = '0.0.0.0'
+PORT = 5000
+
